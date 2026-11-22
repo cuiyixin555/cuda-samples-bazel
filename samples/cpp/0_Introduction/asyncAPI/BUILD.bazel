@@ -1,0 +1,27 @@
+genrule(
+    name = "async_api_demo_executable",
+    srcs = [
+        "async_api.cu",
+        "async_api.h",
+        "async_api_demo.cpp",
+    ],
+    outs = ["async_api_demo"],
+    cmd = """
+NVCC=$$(command -v nvcc 2>/dev/null || true)
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then
+  NVCC=/usr/local/cuda/bin/nvcc
+fi
+if [ -z "$$NVCC" ]; then
+  echo "nvcc was not found in PATH or /usr/local/cuda/bin" >&2
+  exit 1
+fi
+"$$NVCC" -std=c++17 -O2 \
+  $(location async_api_demo.cpp) \
+  $(location async_api.cu) \
+  -I$(RULEDIR) \
+  -o $@
+""",
+    executable = True,
+    local = True,
+    tags = ["no-sandbox"],
+)
