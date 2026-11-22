@@ -3,12 +3,6 @@
 # CUDA Samples Bazel Build
 This is CUDA Samples with Bazel Build
 
-# Reference source code is following as
-```bash
-https://github.com/NVIDIA/cuda-samples
-https://github.com/bazel-contrib/rules_cuda
-```
-
 # Update the CUDA rules for [Bazel](https://bazel.build)
 
 This repository contains [Starlark](https://github.com/bazelbuild/starlark) implementation of CUDA rules in Bazel.
@@ -47,3 +41,8 @@ $ ./bazel-bin/0_practice/rdc/main
 $ ./bazel-bin/0_practice/thrust/main
 $ ./bazel-bin/1_introduction/UnifiedMemoryStreams/main
 ```
+
+## Reference
+
+- [NVIDIA CUDA Samples](https://github.com/NVIDIA/cuda-samples)
+- [Bazel CUDA rules](https://github.com/bazel-contrib/rules_cuda)
