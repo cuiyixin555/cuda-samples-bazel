@@ -1,0 +1,43 @@
+# MIT License
+#
+# Copyright (c) 2025 CUI Xin (崔 欣)
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+genrule(
+    name = "simple_texture_drv_demo_executable",
+    srcs = [
+        "simple_texture_drv.cu",
+        "simple_texture_drv.h",
+        "simple_texture_drv_demo.cpp",
+        "//samples/cpp/0_Introduction/simpleTexture:texture_image.h",
+    ],
+    outs = ["simple_texture_drv_demo", "simple_texture_drv.ptx"],
+    cmd = """
+NVCC=$$(command -v nvcc 2>/dev/null || true)
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then NVCC=/usr/local/cuda/bin/nvcc; fi
+if [ -z "$$NVCC" ]; then echo "nvcc was not found" >&2; exit 1; fi
+CUDA_ROOT=$$(dirname "$$(dirname "$$(readlink -f "$$NVCC")")")
+STUBS="$$CUDA_ROOT/lib64/stubs"
+if [ ! -f "$$STUBS/libcuda.so" ]; then echo "CUDA driver link stub not found" >&2; exit 1; fi
+"$$NVCC" -std=c++17 -O2 -ptx -DSIMPLE_TEXTURE_DRV_KERNEL $(location simple_texture_drv.cu) -o $(location simple_texture_drv.ptx)
+"$$NVCC" -std=c++17 -O2 $(location simple_texture_drv_demo.cpp) $(location simple_texture_drv.cu) -I$(RULEDIR) -L"$$STUBS" -lcuda -o $(location simple_texture_drv_demo)
+""",
+    local = True,
+    tags = ["no-sandbox"],
+)
