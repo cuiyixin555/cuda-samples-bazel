@@ -172,6 +172,18 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `7_libNVVM/simple` | [README](samples/cpp/7_libNVVM/simple/README.md) |
 | `7_libNVVM/syscalls` | [README](samples/cpp/7_libNVVM/syscalls/README.md) |
 | `7_libNVVM/uvmlite` | [README](samples/cpp/7_libNVVM/uvmlite/README.md) |
+| `8_Platform_Specific/Tegra/EGLSync_CUDAEvent_Interop` | [README](samples/cpp/8_Platform_Specific/Tegra/EGLSync_CUDAEvent_Interop/README.md) |
+| `8_Platform_Specific/Tegra/cuDLAErrorReporting` | [README](samples/cpp/8_Platform_Specific/Tegra/cuDLAErrorReporting/README.md) |
+| `8_Platform_Specific/Tegra/cuDLAHybridMode` | [README](samples/cpp/8_Platform_Specific/Tegra/cuDLAHybridMode/README.md) |
+| `8_Platform_Specific/Tegra/cuDLALayerwiseStatsHybrid` | [README](samples/cpp/8_Platform_Specific/Tegra/cuDLALayerwiseStatsHybrid/README.md) |
+| `8_Platform_Specific/Tegra/cuDLALayerwiseStatsStandalone` | [README](samples/cpp/8_Platform_Specific/Tegra/cuDLALayerwiseStatsStandalone/README.md) |
+| `8_Platform_Specific/Tegra/cuDLAStandaloneMode` | [README](samples/cpp/8_Platform_Specific/Tegra/cuDLAStandaloneMode/README.md) |
+| `8_Platform_Specific/Tegra/cudaNvSciBufMultiplanar` | [README](samples/cpp/8_Platform_Specific/Tegra/cudaNvSciBufMultiplanar/README.md) |
+| `8_Platform_Specific/Tegra/cudaNvSciNvMedia` | [README](samples/cpp/8_Platform_Specific/Tegra/cudaNvSciNvMedia/README.md) |
+| `8_Platform_Specific/Tegra/fluidsGLES` | [README](samples/cpp/8_Platform_Specific/Tegra/fluidsGLES/README.md) |
+| `8_Platform_Specific/Tegra/nbody_opengles` | [README](samples/cpp/8_Platform_Specific/Tegra/nbody_opengles/README.md) |
+| `8_Platform_Specific/Tegra/simpleGLES` | [README](samples/cpp/8_Platform_Specific/Tegra/simpleGLES/README.md) |
+| `8_Platform_Specific/Tegra/simpleGLES_EGLOutput` | [README](samples/cpp/8_Platform_Specific/Tegra/simpleGLES_EGLOutput/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
