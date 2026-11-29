@@ -184,6 +184,15 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `8_Platform_Specific/Tegra/nbody_opengles` | [README](samples/cpp/8_Platform_Specific/Tegra/nbody_opengles/README.md) |
 | `8_Platform_Specific/Tegra/simpleGLES` | [README](samples/cpp/8_Platform_Specific/Tegra/simpleGLES/README.md) |
 | `8_Platform_Specific/Tegra/simpleGLES_EGLOutput` | [README](samples/cpp/8_Platform_Specific/Tegra/simpleGLES_EGLOutput/README.md) |
+| `9_CUDA_Tile/helloTile` | [README](samples/cpp/9_CUDA_Tile/helloTile/README.md) |
+| `9_CUDA_Tile/tileBmm` | [README](samples/cpp/9_CUDA_Tile/tileBmm/README.md) |
+| `9_CUDA_Tile/tileLayerNorm` | [README](samples/cpp/9_CUDA_Tile/tileLayerNorm/README.md) |
+| `9_CUDA_Tile/tileMatmul` | [README](samples/cpp/9_CUDA_Tile/tileMatmul/README.md) |
+| `9_CUDA_Tile/tileMatmulAutotuner` | [README](samples/cpp/9_CUDA_Tile/tileMatmulAutotuner/README.md) |
+| `9_CUDA_Tile/tileRope` | [README](samples/cpp/9_CUDA_Tile/tileRope/README.md) |
+| `9_CUDA_Tile/tileSpMV` | [README](samples/cpp/9_CUDA_Tile/tileSpMV/README.md) |
+| `9_CUDA_Tile/tileTranspose` | [README](samples/cpp/9_CUDA_Tile/tileTranspose/README.md) |
+| `9_CUDA_Tile/tileVectorAdd` | [README](samples/cpp/9_CUDA_Tile/tileVectorAdd/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun

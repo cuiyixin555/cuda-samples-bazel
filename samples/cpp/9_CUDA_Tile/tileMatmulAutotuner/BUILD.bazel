@@ -1,0 +1,66 @@
+# MIT License
+#
+# Copyright (c) 2026 CUI Xin
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+genrule(
+    name = "tile_matmul_autotuner_demo_executable",
+    srcs = [
+        "tile_matmul_autotuner_demo.cpp",
+        "tile_matmul_autotuner_demo.h",
+        "matmul_autotuner.cpp",
+        "matmul.cu",
+        "autotuner_search_space.conf",
+        "backend_common.h",
+        "backend_nvcc.h",
+        "backend_nvrtc.h",
+        "//samples/cpp/9_CUDA_Tile/Benchmark_Common:benchmark.h",
+        "//samples/cpp/9_CUDA_Tile/Benchmark_Common:cuda_tile_support.h",
+        "//samples/cpp/9_CUDA_Tile/Benchmark_Common:matmul_benchmark.h",
+    ],
+    outs = ["tile_matmul_autotuner_demo"],
+    cmd = """
+NVCC=$$(command -v nvcc 2>/dev/null || true)
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then NVCC=/usr/local/cuda/bin/nvcc; fi
+if [ -z "$$NVCC" ]; then echo "nvcc is required to build CUDA Tile samples" >&2; exit 1; fi
+CUDA_ARCH=$${CUDA_ARCH:-89}
+case "$$CUDA_ARCH" in sm_* ) CUDA_ARCH=$${CUDA_ARCH#sm_} ;; esac
+case "$$CUDA_ARCH" in
+  80|86|87|89|90|100|103|107|110|120|121) ;;
+  75) echo "CUDA_ARCH=75/SM75 is disallowed for CUDA Tile" >&2; exit 1 ;;
+  *) echo "Unsupported CUDA_ARCH '$$CUDA_ARCH'; allowed: 80,86,87,89,90,100,103,107,110,120,121" >&2; exit 1 ;;
+esac
+CUDA_BIN=$$(dirname "$$NVCC")
+CUDA_ROOT=$$(dirname "$$CUDA_BIN")
+TILEIRAS=$$(command -v tileiras 2>/dev/null || printf '%s/tileiras' "$$CUDA_BIN")
+"$$NVCC" --enable-tile -std=c++20 -O2 -arch="compute_$$CUDA_ARCH" -code="sm_$$CUDA_ARCH" \\
+  -Xcompiler=-U_FORTIFY_SOURCE -Xcompiler=-D_FORTIFY_SOURCE=0 \\
+  -I$$(dirname $(location //samples/cpp/9_CUDA_Tile/Benchmark_Common:matmul_benchmark.h)) \\
+  -I"$$CUDA_ROOT/include" \\
+  -DCUDA_INCLUDE_PATH=\\"$$CUDA_ROOT/include\\" \\
+  -DNVCC_PATH=\\"$$NVCC\\" -DTILEIRAS_PATH=\\"$$TILEIRAS\\" \\
+  $(location tile_matmul_autotuner_demo.cpp) $(location matmul_autotuner.cpp) \\
+  -L"$$CUDA_ROOT/lib64" -Xlinker -rpath -Xlinker "$$CUDA_ROOT/lib64" \\
+  -lcuda -lcudart -lnvrtc -o $@
+""",
+    executable = True,
+    local = True,
+    tags = ["no-sandbox"],
+)
