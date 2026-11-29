@@ -165,6 +165,13 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `6_Performance/alignedTypes` | [README](samples/cpp/6_Performance/alignedTypes/README.md) |
 | `6_Performance/cudaGraphsPerfScaling` | [README](samples/cpp/6_Performance/cudaGraphsPerfScaling/README.md) |
 | `6_Performance/transpose` | [README](samples/cpp/6_Performance/transpose/README.md) |
+| `7_libNVVM/cuda-c-linking` | [README](samples/cpp/7_libNVVM/cuda-c-linking/README.md) |
+| `7_libNVVM/cuda-shared-memory` | [README](samples/cpp/7_libNVVM/cuda-shared-memory/README.md) |
+| `7_libNVVM/device-side-launch` | [README](samples/cpp/7_libNVVM/device-side-launch/README.md) |
+| `7_libNVVM/ptxgen` | [README](samples/cpp/7_libNVVM/ptxgen/README.md) |
+| `7_libNVVM/simple` | [README](samples/cpp/7_libNVVM/simple/README.md) |
+| `7_libNVVM/syscalls` | [README](samples/cpp/7_libNVVM/syscalls/README.md) |
+| `7_libNVVM/uvmlite` | [README](samples/cpp/7_libNVVM/uvmlite/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun

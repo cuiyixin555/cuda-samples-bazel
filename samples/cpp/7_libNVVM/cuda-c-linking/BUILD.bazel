@@ -1,0 +1,85 @@
+# MIT License
+#
+# Copyright (c) 2026 CUI Xin
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+
+genrule(
+    name = "mathfuncs64_archive",
+    srcs = ["cuda-c-linking.cu"],
+    outs = ["libmathfuncs64.a"],
+    cmd = """
+CUDA_HOME=$${CUDA_HOME:-}
+if [ -n "$$CUDA_HOME" ] && [ ! -x "$$CUDA_HOME/bin/nvcc" ]; then echo "nvcc was not found under CUDA_HOME=$$CUDA_HOME" >&2; exit 1; fi
+NVCC=""
+if [ -n "$$CUDA_HOME" ] && [ -x "$$CUDA_HOME/bin/nvcc" ]; then NVCC="$$CUDA_HOME/bin/nvcc"; fi
+if [ -z "$$NVCC" ]; then NVCC=$$(command -v nvcc 2>/dev/null || true); fi
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then NVCC=/usr/local/cuda/bin/nvcc; fi
+if [ -z "$$NVCC" ]; then echo "nvcc was not found" >&2; exit 1; fi
+"$$NVCC" -m64 -arch=compute_75 -dc $(location cuda-c-linking.cu) -o math-funcs64.o
+"$$NVCC" -m64 -lib math-funcs64.o -o $@
+""",
+    local = True,
+    tags = ["no-sandbox"],
+)
+
+genrule(
+    name = "cuda_c_linking_demo_executable",
+    srcs = [
+        "cuda-c-linking_demo.cpp",
+        "cuda-c-linking.h",
+        "//samples/cpp/7_libNVVM/common:include/DDSWriter.h",
+        ":libmathfuncs64.a",
+    ],
+    outs = ["cuda-c-linking_demo"],
+    cmd = """
+CUDA_HOME=$${CUDA_HOME:-}
+if [ -n "$$CUDA_HOME" ] && [ ! -x "$$CUDA_HOME/bin/nvcc" ]; then echo "nvcc was not found under CUDA_HOME=$$CUDA_HOME" >&2; exit 1; fi
+NVCC=""
+if [ -n "$$CUDA_HOME" ] && [ -x "$$CUDA_HOME/bin/nvcc" ]; then NVCC="$$CUDA_HOME/bin/nvcc"; fi
+if [ -z "$$NVCC" ]; then NVCC=$$(command -v nvcc 2>/dev/null || true); fi
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then NVCC=/usr/local/cuda/bin/nvcc; fi
+if [ -z "$$NVCC" ]; then echo "nvcc was not found" >&2; exit 1; fi
+if [ -z "$$CUDA_HOME" ]; then CUDA_HOME=$$(cd "$$(dirname "$$NVCC")/.." && pwd); fi
+CUDA_ROOT=$$CUDA_HOME
+LLVM_CONFIG=$$(command -v llvm-config 2>/dev/null || true)
+if [ -z "$$LLVM_CONFIG" ]; then echo "llvm-config was not found" >&2; exit 1; fi
+CUDA_DRIVER_LIB="$$CUDA_ROOT/targets/x86_64-linux/lib/stubs"
+CUDA_DRIVER_RPATH=""
+if [ -e /usr/lib/wsl/lib/libcuda.so ]; then
+  CUDA_DRIVER_LIB=/usr/lib/wsl/lib
+  CUDA_DRIVER_RPATH="-Wl,-rpath,/usr/lib/wsl/lib"
+elif [ -e "$$CUDA_ROOT/lib64/libcuda.so" ]; then
+  CUDA_DRIVER_LIB="$$CUDA_ROOT/lib64"
+  CUDA_DRIVER_RPATH="-Wl,-rpath,$$CUDA_ROOT/lib64"
+fi
+g++ $$($$LLVM_CONFIG --cxxflags) -O2 -std=c++17 -I"$$CUDA_ROOT/include" -I"$$CUDA_ROOT/nvvm/include" -I$(RULEDIR) \
+  $(location cuda-c-linking_demo.cpp) -o $@ \
+  $$($$LLVM_CONFIG --ldflags --system-libs --libs core support) \
+  -L"$$CUDA_ROOT/nvvm/lib64" -Wl,-rpath,"$$CUDA_ROOT/nvvm/lib64" -lnvvm \
+  -L"$$CUDA_DRIVER_LIB" $$CUDA_DRIVER_RPATH -lcuda
+""",
+    executable = True,
+    local = True,
+    tags = ["no-sandbox"],
+)
+
+exports_files([
+    "cuda-c-linking.h",
+])
