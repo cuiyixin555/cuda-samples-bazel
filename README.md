@@ -56,6 +56,37 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `1_Utilities/deviceQuery` | [README](samples/cpp/1_Utilities/deviceQuery/README.md) |
 | `1_Utilities/deviceQueryDrv` | [README](samples/cpp/1_Utilities/deviceQueryDrv/README.md) |
 | `1_Utilities/topologyQuery` | [README](samples/cpp/1_Utilities/topologyQuery/README.md) |
+| `2_Concepts_and_Techniques/EGLStream_CUDA_CrossGPU` | [README](samples/cpp/2_Concepts_and_Techniques/EGLStream_CUDA_CrossGPU/README.md) |
+| `2_Concepts_and_Techniques/EGLStream_CUDA_Interop` | [README](samples/cpp/2_Concepts_and_Techniques/EGLStream_CUDA_Interop/README.md) |
+| `2_Concepts_and_Techniques/FunctionPointers` | [README](samples/cpp/2_Concepts_and_Techniques/FunctionPointers/README.md) |
+| `2_Concepts_and_Techniques/MC_EstimatePiInlineP` | [README](samples/cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineP/README.md) |
+| `2_Concepts_and_Techniques/MC_EstimatePiInlineQ` | [README](samples/cpp/2_Concepts_and_Techniques/MC_EstimatePiInlineQ/README.md) |
+| `2_Concepts_and_Techniques/MC_EstimatePiP` | [README](samples/cpp/2_Concepts_and_Techniques/MC_EstimatePiP/README.md) |
+| `2_Concepts_and_Techniques/MC_EstimatePiQ` | [README](samples/cpp/2_Concepts_and_Techniques/MC_EstimatePiQ/README.md) |
+| `2_Concepts_and_Techniques/MC_SingleAsianOptionP` | [README](samples/cpp/2_Concepts_and_Techniques/MC_SingleAsianOptionP/README.md) |
+| `2_Concepts_and_Techniques/boxFilter` | [README](samples/cpp/2_Concepts_and_Techniques/boxFilter/README.md) |
+| `2_Concepts_and_Techniques/convolutionSeparable` | [README](samples/cpp/2_Concepts_and_Techniques/convolutionSeparable/README.md) |
+| `2_Concepts_and_Techniques/convolutionTexture` | [README](samples/cpp/2_Concepts_and_Techniques/convolutionTexture/README.md) |
+| `2_Concepts_and_Techniques/dct8x8` | [README](samples/cpp/2_Concepts_and_Techniques/dct8x8/README.md) |
+| `2_Concepts_and_Techniques/eigenvalues` | [README](samples/cpp/2_Concepts_and_Techniques/eigenvalues/README.md) |
+| `2_Concepts_and_Techniques/histogram` | [README](samples/cpp/2_Concepts_and_Techniques/histogram/README.md) |
+| `2_Concepts_and_Techniques/imageDenoising` | [README](samples/cpp/2_Concepts_and_Techniques/imageDenoising/README.md) |
+| `2_Concepts_and_Techniques/inlinePTX` | [README](samples/cpp/2_Concepts_and_Techniques/inlinePTX/README.md) |
+| `2_Concepts_and_Techniques/interval` | [README](samples/cpp/2_Concepts_and_Techniques/interval/README.md) |
+| `2_Concepts_and_Techniques/particles` | [README](samples/cpp/2_Concepts_and_Techniques/particles/README.md) |
+| `2_Concepts_and_Techniques/radixSortThrust` | [README](samples/cpp/2_Concepts_and_Techniques/radixSortThrust/README.md) |
+| `2_Concepts_and_Techniques/reduction` | [README](samples/cpp/2_Concepts_and_Techniques/reduction/README.md) |
+| `2_Concepts_and_Techniques/reductionMultiBlockCG` | [README](samples/cpp/2_Concepts_and_Techniques/reductionMultiBlockCG/README.md) |
+| `2_Concepts_and_Techniques/scalarProd` | [README](samples/cpp/2_Concepts_and_Techniques/scalarProd/README.md) |
+| `2_Concepts_and_Techniques/scan` | [README](samples/cpp/2_Concepts_and_Techniques/scan/README.md) |
+| `2_Concepts_and_Techniques/segmentationTreeThrust` | [README](samples/cpp/2_Concepts_and_Techniques/segmentationTreeThrust/README.md) |
+| `2_Concepts_and_Techniques/shfl_scan` | [README](samples/cpp/2_Concepts_and_Techniques/shfl_scan/README.md) |
+| `2_Concepts_and_Techniques/sortingNetworks` | [README](samples/cpp/2_Concepts_and_Techniques/sortingNetworks/README.md) |
+| `2_Concepts_and_Techniques/streamOrderedAllocation` | [README](samples/cpp/2_Concepts_and_Techniques/streamOrderedAllocation/README.md) |
+| `2_Concepts_and_Techniques/streamOrderedAllocationIPC` | [README](samples/cpp/2_Concepts_and_Techniques/streamOrderedAllocationIPC/README.md) |
+| `2_Concepts_and_Techniques/streamOrderedAllocationP2P` | [README](samples/cpp/2_Concepts_and_Techniques/streamOrderedAllocationP2P/README.md) |
+| `2_Concepts_and_Techniques/threadFenceReduction` | [README](samples/cpp/2_Concepts_and_Techniques/threadFenceReduction/README.md) |
+| `2_Concepts_and_Techniques/threadMigration` | [README](samples/cpp/2_Concepts_and_Techniques/threadMigration/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
