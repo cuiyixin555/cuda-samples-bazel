@@ -193,6 +193,7 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `9_CUDA_Tile/tileSpMV` | [README](samples/cpp/9_CUDA_Tile/tileSpMV/README.md) |
 | `9_CUDA_Tile/tileTranspose` | [README](samples/cpp/9_CUDA_Tile/tileTranspose/README.md) |
 | `9_CUDA_Tile/tileVectorAdd` | [README](samples/cpp/9_CUDA_Tile/tileVectorAdd/README.md) |
+| `10_Safety/sharedCtx` | [README](samples/cpp/10_Safety/sharedCtx/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
