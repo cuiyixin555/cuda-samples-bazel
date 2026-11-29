@@ -128,6 +128,38 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `4_CUDA_Libraries/lineOfSight` | [README](samples/cpp/4_CUDA_Libraries/lineOfSight/README.md) |
 | `4_CUDA_Libraries/oceanFFT` | [README](samples/cpp/4_CUDA_Libraries/oceanFFT/README.md) |
 | `4_CUDA_Libraries/randomFog` | [README](samples/cpp/4_CUDA_Libraries/randomFog/README.md) |
+| `5_Domain_Specific/BlackScholes` | [README](samples/cpp/5_Domain_Specific/BlackScholes/README.md) |
+| `5_Domain_Specific/FDTD3d` | [README](samples/cpp/5_Domain_Specific/FDTD3d/README.md) |
+| `5_Domain_Specific/HSOpticalFlow` | [README](samples/cpp/5_Domain_Specific/HSOpticalFlow/README.md) |
+| `5_Domain_Specific/Mandelbrot` | [README](samples/cpp/5_Domain_Specific/Mandelbrot/README.md) |
+| `5_Domain_Specific/MonteCarloMultiGPU` | [README](samples/cpp/5_Domain_Specific/MonteCarloMultiGPU/README.md) |
+| `5_Domain_Specific/NV12toBGRandResize` | [README](samples/cpp/5_Domain_Specific/NV12toBGRandResize/README.md) |
+| `5_Domain_Specific/SobelFilter` | [README](samples/cpp/5_Domain_Specific/SobelFilter/README.md) |
+| `5_Domain_Specific/SobolQRNG` | [README](samples/cpp/5_Domain_Specific/SobolQRNG/README.md) |
+| `5_Domain_Specific/bicubicTexture` | [README](samples/cpp/5_Domain_Specific/bicubicTexture/README.md) |
+| `5_Domain_Specific/bilateralFilter` | [README](samples/cpp/5_Domain_Specific/bilateralFilter/README.md) |
+| `5_Domain_Specific/binomialOptions` | [README](samples/cpp/5_Domain_Specific/binomialOptions/README.md) |
+| `5_Domain_Specific/convolutionFFT2D` | [README](samples/cpp/5_Domain_Specific/convolutionFFT2D/README.md) |
+| `5_Domain_Specific/dwtHaar1D` | [README](samples/cpp/5_Domain_Specific/dwtHaar1D/README.md) |
+| `5_Domain_Specific/dxtc` | [README](samples/cpp/5_Domain_Specific/dxtc/README.md) |
+| `5_Domain_Specific/fastWalshTransform` | [README](samples/cpp/5_Domain_Specific/fastWalshTransform/README.md) |
+| `5_Domain_Specific/fluidsGL` | [README](samples/cpp/5_Domain_Specific/fluidsGL/README.md) |
+| `5_Domain_Specific/marchingCubes` | [README](samples/cpp/5_Domain_Specific/marchingCubes/README.md) |
+| `5_Domain_Specific/nbody` | [README](samples/cpp/5_Domain_Specific/nbody/README.md) |
+| `5_Domain_Specific/postProcessGL` | [README](samples/cpp/5_Domain_Specific/postProcessGL/README.md) |
+| `5_Domain_Specific/quasirandomGenerator` | [README](samples/cpp/5_Domain_Specific/quasirandomGenerator/README.md) |
+| `5_Domain_Specific/recursiveGaussian` | [README](samples/cpp/5_Domain_Specific/recursiveGaussian/README.md) |
+| `5_Domain_Specific/simpleD3D11` | [README](samples/cpp/5_Domain_Specific/simpleD3D11/README.md) |
+| `5_Domain_Specific/simpleD3D11Texture` | [README](samples/cpp/5_Domain_Specific/simpleD3D11Texture/README.md) |
+| `5_Domain_Specific/simpleD3D12` | [README](samples/cpp/5_Domain_Specific/simpleD3D12/README.md) |
+| `5_Domain_Specific/simpleGL` | [README](samples/cpp/5_Domain_Specific/simpleGL/README.md) |
+| `5_Domain_Specific/simpleVulkan` | [README](samples/cpp/5_Domain_Specific/simpleVulkan/README.md) |
+| `5_Domain_Specific/simpleVulkanMMAP` | [README](samples/cpp/5_Domain_Specific/simpleVulkanMMAP/README.md) |
+| `5_Domain_Specific/smokeParticles` | [README](samples/cpp/5_Domain_Specific/smokeParticles/README.md) |
+| `5_Domain_Specific/stereoDisparity` | [README](samples/cpp/5_Domain_Specific/stereoDisparity/README.md) |
+| `5_Domain_Specific/volumeFiltering` | [README](samples/cpp/5_Domain_Specific/volumeFiltering/README.md) |
+| `5_Domain_Specific/volumeRender` | [README](samples/cpp/5_Domain_Specific/volumeRender/README.md) |
+| `5_Domain_Specific/vulkanImageCUDA` | [README](samples/cpp/5_Domain_Specific/vulkanImageCUDA/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
