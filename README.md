@@ -228,6 +228,9 @@ command-line arguments to the Python implementation.
 | `python/2_CoreConcepts/tmaTensorMap` | [README](samples/python/2_CoreConcepts/tmaTensorMap/README.md) |
 | `python/3_FrameworkInterop/customPyTorchKernel` | [README](samples/python/3_FrameworkInterop/customPyTorchKernel/README.md) |
 | `python/3_FrameworkInterop/customTensorFlowKernel` | [README](samples/python/3_FrameworkInterop/customTensorFlowKernel/README.md) |
+| `python/4_DistributedComputing/ipcMemoryPool` | [README](samples/python/4_DistributedComputing/ipcMemoryPool/README.md) |
+| `python/4_DistributedComputing/multiGPUGradientAverage` | [README](samples/python/4_DistributedComputing/multiGPUGradientAverage/README.md) |
+| `python/4_DistributedComputing/simpleP2P` | [README](samples/python/4_DistributedComputing/simpleP2P/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
