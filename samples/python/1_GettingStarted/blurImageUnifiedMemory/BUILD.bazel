@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "blurImageUnifiedMemory_demo_executable",
+    output = "blurImageUnifiedMemory_demo",
+    wrapper = "blurImageUnifiedMemory_demo.cpp",
+    script = "blurImageUnifiedMemory.py",
+)

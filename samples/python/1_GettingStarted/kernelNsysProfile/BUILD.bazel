@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "kernelNsysProfile_demo_executable",
+    output = "kernelNsysProfile_demo",
+    wrapper = "kernelNsysProfile_demo.cpp",
+    script = "kernelNsysProfile.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

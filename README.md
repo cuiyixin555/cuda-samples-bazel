@@ -13,6 +13,9 @@ These rules provide some macros and rules that make it easier to build CUDA with
 
 Each implemented C++ sample keeps its entry point in `<name>_demo.cpp` and
 its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
+Python CUDA samples use `<name>_demo.cpp` as a Bazel-built launcher paired
+with `<name>.py`; the launcher uses `PYTHON` (default `python3`) and forwards
+command-line arguments to the Python implementation.
 
 | Sample | Documentation |
 | --- | --- |
@@ -194,6 +197,14 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `9_CUDA_Tile/tileTranspose` | [README](samples/cpp/9_CUDA_Tile/tileTranspose/README.md) |
 | `9_CUDA_Tile/tileVectorAdd` | [README](samples/cpp/9_CUDA_Tile/tileVectorAdd/README.md) |
 | `10_Safety/sharedCtx` | [README](samples/cpp/10_Safety/sharedCtx/README.md) |
+| `python/1_GettingStarted/blurImageUnifiedMemory` | [README](samples/python/1_GettingStarted/blurImageUnifiedMemory/README.md) |
+| `python/1_GettingStarted/copyImageArraytoGPU` | [README](samples/python/1_GettingStarted/copyImageArraytoGPU/README.md) |
+| `python/1_GettingStarted/deviceQuery` | [README](samples/python/1_GettingStarted/deviceQuery/README.md) |
+| `python/1_GettingStarted/kernelNsysProfile` | [README](samples/python/1_GettingStarted/kernelNsysProfile/README.md) |
+| `python/1_GettingStarted/numpyVsCupy` | [README](samples/python/1_GettingStarted/numpyVsCupy/README.md) |
+| `python/1_GettingStarted/simplePrint` | [README](samples/python/1_GettingStarted/simplePrint/README.md) |
+| `python/1_GettingStarted/systemInfo` | [README](samples/python/1_GettingStarted/systemInfo/README.md) |
+| `python/1_GettingStarted/vectorAdd` | [README](samples/python/1_GettingStarted/vectorAdd/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun

@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "simplePrint_demo_executable",
+    output = "simplePrint_demo",
+    wrapper = "simplePrint_demo.cpp",
+    script = "simplePrint.py",
+)

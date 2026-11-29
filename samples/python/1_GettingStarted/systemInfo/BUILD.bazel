@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "systemInfo_demo_executable",
+    output = "systemInfo_demo",
+    wrapper = "systemInfo_demo.cpp",
+    script = "systemInfo.py",
+)

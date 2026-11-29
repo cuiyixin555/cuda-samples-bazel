@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "numpyVsCupy_demo_executable",
+    output = "numpyVsCupy_demo",
+    wrapper = "numpyVsCupy_demo.cpp",
+    script = "numpyVsCupy.py",
+)

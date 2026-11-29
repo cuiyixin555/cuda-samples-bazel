@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "deviceQuery_demo_executable",
+    output = "deviceQuery_demo",
+    wrapper = "deviceQuery_demo.cpp",
+    script = "deviceQuery.py",
+)

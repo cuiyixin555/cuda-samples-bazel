@@ -1,0 +1,7 @@
+exports_files(
+    [
+        "python_demo_launcher.h",
+        "Utilities/cuda_samples_utils.py",
+    ],
+    visibility = ["//visibility:public"],
+)
