@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "fftSignalAnalysis_demo_executable",
+    output = "fftSignalAnalysis_demo",
+    wrapper = "fftSignalAnalysis_demo.cpp",
+    script = "fftSignalAnalysis.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "matrixMulSharedMem_demo_executable",
+    output = "matrixMulSharedMem_demo",
+    wrapper = "matrixMulSharedMem_demo.cpp",
+    script = "matrixMulSharedMem.py",
+)

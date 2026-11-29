@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "parallelHistogram_demo_executable",
+    output = "parallelHistogram_demo",
+    wrapper = "parallelHistogram_demo.cpp",
+    script = "parallelHistogram.py",
+)

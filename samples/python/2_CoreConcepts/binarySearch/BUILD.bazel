@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "binarySearch_demo_executable",
+    output = "binarySearch_demo",
+    wrapper = "binarySearch_demo.cpp",
+    script = "binarySearch.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

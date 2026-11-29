@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "processCheckpoint_demo_executable",
+    output = "processCheckpoint_demo",
+    wrapper = "processCheckpoint_demo.cpp",
+    script = "processCheckpoint.py",
+)

@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "simpleZeroCopy_demo_executable",
+    output = "simpleZeroCopy_demo",
+    wrapper = "simpleZeroCopy_demo.cpp",
+    script = "simpleZeroCopy.py",
+)

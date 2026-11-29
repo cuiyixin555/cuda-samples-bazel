@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "launchConfigTuning_demo_executable",
+    output = "launchConfigTuning_demo",
+    wrapper = "launchConfigTuning_demo.cpp",
+    script = "launchConfigTuning.py",
+)

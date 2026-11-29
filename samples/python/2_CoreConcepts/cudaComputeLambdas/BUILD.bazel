@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "cudaComputeLambdas_demo_executable",
+    output = "cudaComputeLambdas_demo",
+    wrapper = "cudaComputeLambdas_demo.cpp",
+    script = "cudaComputeLambdas.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

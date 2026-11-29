@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "pageRank_demo_executable",
+    output = "pageRank_demo",
+    wrapper = "pageRank_demo.cpp",
+    script = "pageRank.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "greenContext_demo_executable",
+    output = "greenContext_demo",
+    wrapper = "greenContext_demo.cpp",
+    script = "greenContext.py",
+)

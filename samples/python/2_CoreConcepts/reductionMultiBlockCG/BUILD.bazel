@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "reductionMultiBlockCG_demo_executable",
+    output = "reductionMultiBlockCG_demo",
+    wrapper = "reductionMultiBlockCG_demo.cpp",
+    script = "reductionMultiBlockCG.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

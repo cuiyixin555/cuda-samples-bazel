@@ -205,6 +205,27 @@ command-line arguments to the Python implementation.
 | `python/1_GettingStarted/simplePrint` | [README](samples/python/1_GettingStarted/simplePrint/README.md) |
 | `python/1_GettingStarted/systemInfo` | [README](samples/python/1_GettingStarted/systemInfo/README.md) |
 | `python/1_GettingStarted/vectorAdd` | [README](samples/python/1_GettingStarted/vectorAdd/README.md) |
+| `python/2_CoreConcepts/binarySearch` | [README](samples/python/2_CoreConcepts/binarySearch/README.md) |
+| `python/2_CoreConcepts/blockwiseSum` | [README](samples/python/2_CoreConcepts/blockwiseSum/README.md) |
+| `python/2_CoreConcepts/cudaComputeLambdas` | [README](samples/python/2_CoreConcepts/cudaComputeLambdas/README.md) |
+| `python/2_CoreConcepts/cudaGraphs` | [README](samples/python/2_CoreConcepts/cudaGraphs/README.md) |
+| `python/2_CoreConcepts/fftSignalAnalysis` | [README](samples/python/2_CoreConcepts/fftSignalAnalysis/README.md) |
+| `python/2_CoreConcepts/greenContext` | [README](samples/python/2_CoreConcepts/greenContext/README.md) |
+| `python/2_CoreConcepts/jitLtoLinking` | [README](samples/python/2_CoreConcepts/jitLtoLinking/README.md) |
+| `python/2_CoreConcepts/launchConfigTuning` | [README](samples/python/2_CoreConcepts/launchConfigTuning/README.md) |
+| `python/2_CoreConcepts/matrixMulSharedMem` | [README](samples/python/2_CoreConcepts/matrixMulSharedMem/README.md) |
+| `python/2_CoreConcepts/memoryResources` | [README](samples/python/2_CoreConcepts/memoryResources/README.md) |
+| `python/2_CoreConcepts/pageRank` | [README](samples/python/2_CoreConcepts/pageRank/README.md) |
+| `python/2_CoreConcepts/parallelHistogram` | [README](samples/python/2_CoreConcepts/parallelHistogram/README.md) |
+| `python/2_CoreConcepts/parallelReduction` | [README](samples/python/2_CoreConcepts/parallelReduction/README.md) |
+| `python/2_CoreConcepts/persistentProgramCache` | [README](samples/python/2_CoreConcepts/persistentProgramCache/README.md) |
+| `python/2_CoreConcepts/prefixSum` | [README](samples/python/2_CoreConcepts/prefixSum/README.md) |
+| `python/2_CoreConcepts/processCheckpoint` | [README](samples/python/2_CoreConcepts/processCheckpoint/README.md) |
+| `python/2_CoreConcepts/reduction` | [README](samples/python/2_CoreConcepts/reduction/README.md) |
+| `python/2_CoreConcepts/reductionMultiBlockCG` | [README](samples/python/2_CoreConcepts/reductionMultiBlockCG/README.md) |
+| `python/2_CoreConcepts/simpleZeroCopy` | [README](samples/python/2_CoreConcepts/simpleZeroCopy/README.md) |
+| `python/2_CoreConcepts/streamingCopyComputeOverlap` | [README](samples/python/2_CoreConcepts/streamingCopyComputeOverlap/README.md) |
+| `python/2_CoreConcepts/tmaTensorMap` | [README](samples/python/2_CoreConcepts/tmaTensorMap/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun

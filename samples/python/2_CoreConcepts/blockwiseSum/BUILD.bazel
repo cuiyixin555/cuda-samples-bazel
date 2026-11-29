@@ -1,0 +1,9 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "blockwiseSum_demo_executable",
+    output = "blockwiseSum_demo",
+    wrapper = "blockwiseSum_demo.cpp",
+    script = "blockwiseSum.py",
+    extra_srcs = ["//samples/python:Utilities/cuda_samples_utils.py"],
+)

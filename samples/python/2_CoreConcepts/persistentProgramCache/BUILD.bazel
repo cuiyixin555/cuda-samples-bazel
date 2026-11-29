@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "persistentProgramCache_demo_executable",
+    output = "persistentProgramCache_demo",
+    wrapper = "persistentProgramCache_demo.cpp",
+    script = "persistentProgramCache.py",
+)
