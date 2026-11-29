@@ -53,6 +53,9 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `0_Introduction/vectorAddDrv` | [README](samples/cpp/0_Introduction/vectorAddDrv/README.md) |
 | `0_Introduction/vectorAddMMAP` | [README](samples/cpp/0_Introduction/vectorAddMMAP/README.md) |
 | `0_Introduction/vectorAdd_nvrtc` | [README](samples/cpp/0_Introduction/vectorAdd_nvrtc/README.md) |
+| `1_Utilities/deviceQuery` | [README](samples/cpp/1_Utilities/deviceQuery/README.md) |
+| `1_Utilities/deviceQueryDrv` | [README](samples/cpp/1_Utilities/deviceQueryDrv/README.md) |
+| `1_Utilities/topologyQuery` | [README](samples/cpp/1_Utilities/topologyQuery/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun

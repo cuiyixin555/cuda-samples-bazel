@@ -1,0 +1,38 @@
+# MIT License
+#
+# Copyright (c) 2025 CUI Xin (崔 欣)
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in
+# all copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+genrule(
+    name = "device_query_drv_demo_executable",
+    srcs = ["device_query_drv.cu", "device_query_drv.h", "device_query_drv_demo.cpp"],
+    outs = ["device_query_drv_demo"],
+    cmd = """
+NVCC=$$(command -v nvcc 2>/dev/null || true)
+if [ -z "$$NVCC" ] && [ -x /usr/local/cuda/bin/nvcc ]; then NVCC=/usr/local/cuda/bin/nvcc; fi
+if [ -z "$$NVCC" ]; then echo "nvcc was not found" >&2; exit 1; fi
+CUDA_ROOT=$$(dirname "$$(dirname "$$(readlink -f "$$NVCC")")")
+STUBS="$$CUDA_ROOT/lib64/stubs"
+if [ ! -f "$$STUBS/libcuda.so" ]; then echo "CUDA driver link stub not found at $$STUBS/libcuda.so" >&2; exit 1; fi
+"$$NVCC" -std=c++17 -O2 $(location device_query_drv_demo.cpp) $(location device_query_drv.cu) -I$(RULEDIR) -L"$$STUBS" -lcuda -o $@
+""",
+    executable = True,
+    local = True,
+    tags = ["no-sandbox"],
+)
