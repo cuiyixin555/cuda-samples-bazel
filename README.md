@@ -115,6 +115,19 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `3_CUDA_Features/simpleCudaGraphs` | [README](samples/cpp/3_CUDA_Features/simpleCudaGraphs/README.md) |
 | `3_CUDA_Features/tf32TensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/tf32TensorCoreGemm/README.md) |
 | `3_CUDA_Features/warpAggregatedAtomicsCG` | [README](samples/cpp/3_CUDA_Features/warpAggregatedAtomicsCG/README.md) |
+| `4_CUDA_Libraries/conjugateGradientCudaGraphs` | [README](samples/cpp/4_CUDA_Libraries/conjugateGradientCudaGraphs/README.md) |
+| `4_CUDA_Libraries/conjugateGradientMultiBlockCG` | [README](samples/cpp/4_CUDA_Libraries/conjugateGradientMultiBlockCG/README.md) |
+| `4_CUDA_Libraries/conjugateGradientMultiDeviceCG` | [README](samples/cpp/4_CUDA_Libraries/conjugateGradientMultiDeviceCG/README.md) |
+| `4_CUDA_Libraries/cubDeviceFind` | [README](samples/cpp/4_CUDA_Libraries/cubDeviceFind/README.md) |
+| `4_CUDA_Libraries/cubDeviceSegmentedScan` | [README](samples/cpp/4_CUDA_Libraries/cubDeviceSegmentedScan/README.md) |
+| `4_CUDA_Libraries/cubDeviceTransform` | [README](samples/cpp/4_CUDA_Libraries/cubDeviceTransform/README.md) |
+| `4_CUDA_Libraries/cudaNvSci` | [README](samples/cpp/4_CUDA_Libraries/cudaNvSci/README.md) |
+| `4_CUDA_Libraries/jitLto` | [README](samples/cpp/4_CUDA_Libraries/jitLto/README.md) |
+| `4_CUDA_Libraries/libcuxxMdspan` | [README](samples/cpp/4_CUDA_Libraries/libcuxxMdspan/README.md) |
+| `4_CUDA_Libraries/libcuxxRandom` | [README](samples/cpp/4_CUDA_Libraries/libcuxxRandom/README.md) |
+| `4_CUDA_Libraries/lineOfSight` | [README](samples/cpp/4_CUDA_Libraries/lineOfSight/README.md) |
+| `4_CUDA_Libraries/oceanFFT` | [README](samples/cpp/4_CUDA_Libraries/oceanFFT/README.md) |
+| `4_CUDA_Libraries/randomFog` | [README](samples/cpp/4_CUDA_Libraries/randomFog/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
