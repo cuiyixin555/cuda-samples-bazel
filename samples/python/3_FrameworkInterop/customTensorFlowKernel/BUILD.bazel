@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "customTensorFlowKernel_demo_executable",
+    output = "customTensorFlowKernel_demo",
+    wrapper = "customTensorFlowKernel_demo.cpp",
+    script = "customTensorFlowKernel.py",
+)

@@ -1,0 +1,8 @@
+load("//samples/python:python_demo.bzl", "python_demo")
+
+python_demo(
+    name = "customPyTorchKernel_demo_executable",
+    output = "customPyTorchKernel_demo",
+    wrapper = "customPyTorchKernel_demo.cpp",
+    script = "customPyTorchKernel.py",
+)

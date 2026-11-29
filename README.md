@@ -226,6 +226,8 @@ command-line arguments to the Python implementation.
 | `python/2_CoreConcepts/simpleZeroCopy` | [README](samples/python/2_CoreConcepts/simpleZeroCopy/README.md) |
 | `python/2_CoreConcepts/streamingCopyComputeOverlap` | [README](samples/python/2_CoreConcepts/streamingCopyComputeOverlap/README.md) |
 | `python/2_CoreConcepts/tmaTensorMap` | [README](samples/python/2_CoreConcepts/tmaTensorMap/README.md) |
+| `python/3_FrameworkInterop/customPyTorchKernel` | [README](samples/python/3_FrameworkInterop/customPyTorchKernel/README.md) |
+| `python/3_FrameworkInterop/customTensorFlowKernel` | [README](samples/python/3_FrameworkInterop/customTensorFlowKernel/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
