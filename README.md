@@ -87,6 +87,34 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `2_Concepts_and_Techniques/streamOrderedAllocationP2P` | [README](samples/cpp/2_Concepts_and_Techniques/streamOrderedAllocationP2P/README.md) |
 | `2_Concepts_and_Techniques/threadFenceReduction` | [README](samples/cpp/2_Concepts_and_Techniques/threadFenceReduction/README.md) |
 | `2_Concepts_and_Techniques/threadMigration` | [README](samples/cpp/2_Concepts_and_Techniques/threadMigration/README.md) |
+| `3_CUDA_Features/StreamPriorities` | [README](samples/cpp/3_CUDA_Features/StreamPriorities/README.md) |
+| `3_CUDA_Features/bf16TensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/bf16TensorCoreGemm/README.md) |
+| `3_CUDA_Features/binaryPartitionCG` | [README](samples/cpp/3_CUDA_Features/binaryPartitionCG/README.md) |
+| `3_CUDA_Features/bindlessTexture` | [README](samples/cpp/3_CUDA_Features/bindlessTexture/README.md) |
+| `3_CUDA_Features/cdpAdvancedQuicksort` | [README](samples/cpp/3_CUDA_Features/cdpAdvancedQuicksort/README.md) |
+| `3_CUDA_Features/cdpBezierTessellation` | [README](samples/cpp/3_CUDA_Features/cdpBezierTessellation/README.md) |
+| `3_CUDA_Features/cdpQuadtree` | [README](samples/cpp/3_CUDA_Features/cdpQuadtree/README.md) |
+| `3_CUDA_Features/cdpSimplePrint` | [README](samples/cpp/3_CUDA_Features/cdpSimplePrint/README.md) |
+| `3_CUDA_Features/cdpSimpleQuicksort` | [README](samples/cpp/3_CUDA_Features/cdpSimpleQuicksort/README.md) |
+| `3_CUDA_Features/cftUnicastPut` | [README](samples/cpp/3_CUDA_Features/cftUnicastPut/README.md) |
+| `3_CUDA_Features/cudaCompressibleMemory` | [README](samples/cpp/3_CUDA_Features/cudaCompressibleMemory/README.md) |
+| `3_CUDA_Features/cudaTensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/cudaTensorCoreGemm/README.md) |
+| `3_CUDA_Features/dmabufInterop` | [README](samples/cpp/3_CUDA_Features/dmabufInterop/README.md) |
+| `3_CUDA_Features/dmmaTensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/dmmaTensorCoreGemm/README.md) |
+| `3_CUDA_Features/globalToShmemAsyncCopy` | [README](samples/cpp/3_CUDA_Features/globalToShmemAsyncCopy/README.md) |
+| `3_CUDA_Features/graphConditionalNodes` | [README](samples/cpp/3_CUDA_Features/graphConditionalNodes/README.md) |
+| `3_CUDA_Features/graphMemoryFootprint` | [README](samples/cpp/3_CUDA_Features/graphMemoryFootprint/README.md) |
+| `3_CUDA_Features/graphMemoryNodes` | [README](samples/cpp/3_CUDA_Features/graphMemoryNodes/README.md) |
+| `3_CUDA_Features/immaTensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/immaTensorCoreGemm/README.md) |
+| `3_CUDA_Features/jacobiCudaGraphs` | [README](samples/cpp/3_CUDA_Features/jacobiCudaGraphs/README.md) |
+| `3_CUDA_Features/localityDomains` | [README](samples/cpp/3_CUDA_Features/localityDomains/README.md) |
+| `3_CUDA_Features/localityDomainsDrv` | [README](samples/cpp/3_CUDA_Features/localityDomainsDrv/README.md) |
+| `3_CUDA_Features/memMapIPCDrv` | [README](samples/cpp/3_CUDA_Features/memMapIPCDrv/README.md) |
+| `3_CUDA_Features/newdelete` | [README](samples/cpp/3_CUDA_Features/newdelete/README.md) |
+| `3_CUDA_Features/ptxjit` | [README](samples/cpp/3_CUDA_Features/ptxjit/README.md) |
+| `3_CUDA_Features/simpleCudaGraphs` | [README](samples/cpp/3_CUDA_Features/simpleCudaGraphs/README.md) |
+| `3_CUDA_Features/tf32TensorCoreGemm` | [README](samples/cpp/3_CUDA_Features/tf32TensorCoreGemm/README.md) |
+| `3_CUDA_Features/warpAggregatedAtomicsCG` | [README](samples/cpp/3_CUDA_Features/warpAggregatedAtomicsCG/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
