@@ -160,6 +160,11 @@ its CUDA implementation and interface in `<name>.cu` and `<name>.h`.
 | `5_Domain_Specific/volumeFiltering` | [README](samples/cpp/5_Domain_Specific/volumeFiltering/README.md) |
 | `5_Domain_Specific/volumeRender` | [README](samples/cpp/5_Domain_Specific/volumeRender/README.md) |
 | `5_Domain_Specific/vulkanImageCUDA` | [README](samples/cpp/5_Domain_Specific/vulkanImageCUDA/README.md) |
+| `6_Performance/LargeKernelParameter` | [README](samples/cpp/6_Performance/LargeKernelParameter/README.md) |
+| `6_Performance/UnifiedMemoryPerf` | [README](samples/cpp/6_Performance/UnifiedMemoryPerf/README.md) |
+| `6_Performance/alignedTypes` | [README](samples/cpp/6_Performance/alignedTypes/README.md) |
+| `6_Performance/cudaGraphsPerfScaling` | [README](samples/cpp/6_Performance/cudaGraphsPerfScaling/README.md) |
+| `6_Performance/transpose` | [README](samples/cpp/6_Performance/transpose/README.md) |
 
 ## Getting Started
 You can open the directory demos to test some UT for fun
